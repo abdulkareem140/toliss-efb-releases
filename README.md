@@ -196,4 +196,4 @@ aircraft and the plugin's recent log (your folder names removed). You can also
 ## Licences
 
 ToLiSS EFB: © 2026 Abdulkareem Samman (see `LICENSE`). It includes Dear ImGui (MIT), nlohmann/json (MIT), and the
-Barlow, IBM Plex Mono and B612 fonts (SIL Open Font License 1.1). Map base layer: Natural Earth (public domain).
+Inter, IBM Plex Mono and B612 fonts (SIL Open Font License 1.1). Map base layer: Natural Earth (public domain).

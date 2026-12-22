@@ -3,6 +3,13 @@
 Each version has a one-line summary (used for the Discord announcements and the release list)
 followed by the details.
 
+## 1.9.12 - 2026-12-22 - iOS look, ZFW CG
+- New look like iOS: the Inter font, Apple's iOS colours (dark and light), iOS switches, segmented controls, sliders and buttons
+- Home screen like an iPad: the blue and teal iPadOS wallpaper (bright on the Home screen), a white clock widget and a frosted weather widget with your departure, arrival and alternate, the apps in a grid with their names, a dock with Flight Plan, Loadsheet, Ground Ops and Map
+- Page 2 of the Home screen (swipe, or tap the dots): the flight, departure countdown and aircraft widgets, with the ZFW CG
+- App icons: flat colour with a bold white symbol
+- Home and Loadsheet show the ZFW CG from the ToLiSS ISCS (as on its weight & balance page), not the gross-weight CG; the loadsheet lists ZFWCG and TOWCG
+
 ## 1.9.11 - 2026-11-23 - AOC messages on the MCDU, callsign from SimBrief
 - AOC messages from the tablet (gate, delay answers, weather...) also go to the aircraft: they show on the MCDU, ATSU > AOC > REC MSGS, while the ToLiSS ATSU is online on Hoppie
 - New setting: Send AOC messages to the aircraft (on by default)
